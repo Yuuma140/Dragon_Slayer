@@ -1,4 +1,4 @@
-from player import Player
+from character import Character
 
 class Action:
     def __init__(self, actor, target):
