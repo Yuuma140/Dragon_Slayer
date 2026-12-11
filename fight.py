@@ -1,5 +1,3 @@
-from character import Character
-
 class Action:
     def __init__(self, actor, target):
         self.actor = actor
@@ -11,3 +9,7 @@ class Action:
 class Attack(Action):
     def execute(self):
         self.target.take_dmg(self.actor.power)
+
+class Defend(Action):
+    def execute(self):
+        self.actor.defending = True

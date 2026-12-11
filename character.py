@@ -1,3 +1,5 @@
+
+
 class Character:
     def __init__(self, name, hp, power):
         self.name = name
@@ -12,9 +14,6 @@ class Character:
 
     def is_alive(self):
         return self.hp > 0
-
-class Player(Character):
-    pass
-
-class Dragon(Character):
-    pass
+    
+    def end_defense(self):
+        self.defending = False
